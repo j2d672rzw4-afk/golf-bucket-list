@@ -34,6 +34,9 @@ figcaption { color: var(--muted); font-size: 10px; padding: 12px 2px; }
 .place { font-size: 10px; letter-spacing: 1.4px; text-transform: uppercase; margin: 0 0 10px; }
 .course-list ul { padding-left: 20px; }
 .course-list ul li { margin-bottom: 7px; }
+.course-website { display: inline-block; margin-top: 12px; padding: 10px 16px; border: 1px solid var(--forest); border-radius: 3px; background: var(--cream); color: var(--forest); text-decoration: none; font-size: 12px; font-weight: 600; }
+.course-website:hover { background: var(--forest); color: var(--white); }
+.new-tab-note { font-size: 10px; font-weight: 400; }
 .film-section, .data-section { padding: 65px max(5%, calc((100% - 1170px) / 2)); }
 .film-section { background: var(--forest); color: var(--white); }
 .film-section .media-copy > p:last-child { color: #e1e8dc; }
