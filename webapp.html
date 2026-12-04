@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Closest to the Pin | Golf Bucket List</title>
+<style>
+:root{--forest:#153e32;--cream:#f5f1e5;--muted:#56675c;--gold:#e9cb82}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--forest);font-family:'Segoe UI',Arial,sans-serif;line-height:1.5}a{color:inherit;text-underline-offset:4px}button,input,select{font:inherit}button,a,input,select{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a5751b;outline-offset:4px}header{max-width:1380px;margin:auto;padding:24px 5%;display:flex;justify-content:space-between;gap:15px;font-size:12px}header strong{letter-spacing:1.5px}.intro{max-width:1380px;margin:auto;padding:16px 5% 25px;display:flex;justify-content:space-between;align-items:end;gap:20px}.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:700;margin:0 0 12px}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.1}h1{font-size:clamp(35px,4.5vw,62px);margin:0}h1 em{color:#64784d}.intro p:last-child{font-size:13px;color:var(--muted);max-width:320px}.game{max-width:1380px;margin:auto;padding:0 5%;display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:20px}.course-panel{min-width:0;background:var(--forest);border-radius:12px;overflow:hidden;position:relative}.course-heading{padding:20px 25px;color:white;display:flex;justify-content:space-between;gap:16px}.course-heading h2{font-size:24px;margin:4px 0}.course-heading p{margin:0;font-size:12px;color:#dbe4d3}.yardage{font:32px Georgia,serif;text-align:right}.yardage small{display:block;font:10px 'Segoe UI',sans-serif;letter-spacing:2px}.course-view{position:relative;background:#345e43}svg{display:block;width:100%;height:auto;max-height:650px}.course-legend{display:flex;justify-content:space-between;gap:10px;padding:13px 22px;color:#e5eadc;font-size:10px;letter-spacing:.5px}.controls{background:#fff;padding:24px;border:1px solid #d7dece;border-radius:12px}.score-strip{display:grid;grid-template-columns:1fr 1fr;gap:15px;border-bottom:1px solid #dce1d4;padding-bottom:18px;margin-bottom:20px}.score-strip span{font-size:10px;letter-spacing:1px;text-transform:uppercase;display:block;color:var(--muted)}.score-strip strong{font:30px Georgia,serif}.wind{padding:15px;background:#edf1e5;border-radius:7px;margin-bottom:22px}.wind strong{display:block;font-size:15px}.wind p{font-size:11px;color:var(--muted);margin:5px 0 0}label{display:block;font-size:12px;font-weight:700;margin:17px 0 9px}select{width:100%;padding:11px;border:1px solid #c4cebe;border-radius:5px;background:#fff;color:var(--forest)}input[type=range]{width:100%;accent-color:var(--forest);margin:6px 0;cursor:pointer}.range-label{display:flex;justify-content:space-between;font-size:10px;color:var(--muted)}output{float:right;font-weight:400}.estimate{font-size:12px;color:var(--muted);padding:14px 0;margin:0}.action{width:100%;border:0;border-radius:5px;background:var(--forest);color:white;padding:15px;cursor:pointer;font-weight:700}.action:hover{background:#285c46}.action:disabled{opacity:.55;cursor:wait}.secondary{display:block;width:100%;background:transparent;color:var(--forest);border:1px solid #c7d0c1;padding:10px;border-radius:5px;margin-top:10px;cursor:pointer}.result{margin-top:17px;padding-top:17px;border-top:1px solid #dce1d4;font-size:13px;min-height:85px}.result strong{display:block;font-family:Georgia,serif;font-size:23px;margin-bottom:5px}.bottom{max-width:1380px;margin:auto;padding:26px 5% 45px;display:grid;grid-template-columns:1fr 1fr;gap:35px}.bottom h2{font-size:23px;margin:0 0 12px}.bottom p{font-size:12px;color:var(--muted);margin:8px 0}table{width:100%;border-collapse:collapse;font-size:12px;text-align:left}td,th{padding:9px 5px;border-bottom:1px solid #d6ddce}th{font-weight:600}.tag{display:inline-block;padding:3px 8px;border:1px solid #ffffff45;border-radius:20px;font-size:10px;color:#e2e9d9}.aim-line{stroke:white;stroke-width:2;stroke-dasharray:7 8;opacity:.6}.distance-ring{fill:none;stroke:#f6f2d870;stroke-width:1;stroke-dasharray:4 6}#ball{filter:drop-shadow(0 2px 2px #0005)}@media(max-width:950px){.game{grid-template-columns:minmax(0,1fr) 280px}.controls{padding:18px}}@media(max-width:720px){.intro{display:block}.intro p:last-child{max-width:none}.game{grid-template-columns:1fr}.course-heading{padding:17px}.bottom{grid-template-columns:1fr;gap:24px}.course-legend{flex-wrap:wrap}header{flex-wrap:wrap}.controls{padding:22px}svg{max-height:none}}
+</style>
+</head>
+<body>
+<header><strong>THE GOLF BUCKET LIST</strong><a href="scratch.html">← Back to my bucket list</a></header>
+<main>
+  <div class="intro"><div><p class="eyebrow">Three holes. Three swings. Make them count.</p><h1>Closest to <em>the Pin.</em></h1></div><p>Read the wind, pick your club, and find the flag. One shot per hole. Up to 1,000 points per shot.</p></div>
+  <div class="game">
+    <section class="course-panel" aria-labelledby="hole-name">
+      <div class="course-heading"><div><span class="tag" id="hole-label">HOLE 1 / 3 · PAR 3</span><h2 id="hole-name">Coastal Carry</h2><p id="hole-note">A seaside green with trouble on the right.</p></div><div class="yardage"><span id="yards">135</span><small>YARDS TO PIN</small></div></div>
+      <div class="course-view">
+        <svg id="course" viewBox="0 0 640 650" role="img" aria-labelledby="course-title course-desc">
+          <title id="course-title">Overhead golf course</title><desc id="course-desc">Tee at the bottom, flag on the green above, sand and water hazards. A dotted line shows your aim direction.</desc>
+          <defs><pattern id="rough" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#416d49"/><circle cx="4" cy="8" r="1" fill="#7b986649"/><circle cx="18" cy="20" r="1" fill="#263e3540"/></pattern><pattern id="stripes" width="640" height="70" patternUnits="userSpaceOnUse"><rect width="640" height="35" fill="#7f9c58"/><rect y="35" width="640" height="35" fill="#89a660"/></pattern><pattern id="water-lines" width="70" height="22" patternUnits="userSpaceOnUse"><rect width="70" height="22" fill="#639797"/><path d="M10 11h28" stroke="#cee7dc" stroke-opacity=".4" fill="none"/></pattern></defs>
+          <rect width="640" height="650" fill="url(#rough)"/>
+          <path d="M255 595 C180 480 260 430 190 340 C125 260 155 140 275 95 C390 50 475 120 449 237 C425 337 356 390 393 474 L371 595Z" fill="#2f583e"/>
+          <path d="M276 568 C220 464 294 436 224 325 C173 247 205 151 294 129 C388 102 426 158 409 233 C387 327 326 407 355 474 L349 568Z" fill="url(#stripes)"/>
+          <path d="M96 635Q152 510 120 386" fill="none" stroke="#b3b38b" stroke-opacity=".45" stroke-width="9"/>
+          <g fill="#244b36" stroke="#52744b" stroke-width="4"><circle cx="76" cy="100" r="24"/><circle cx="104" cy="64" r="20"/><circle cx="540" cy="75" r="25"/><circle cx="575" cy="110" r="20"/><circle cx="73" cy="287" r="27"/><circle cx="105" cy="321" r="18"/><circle cx="549" cy="539" r="29"/><circle cx="583" cy="500" r="20"/><circle cx="488" cy="603" r="20"/></g>
+          <g id="hazards"></g>
+          <ellipse id="green-fringe" cx="320" cy="200" rx="86" ry="66" fill="#93ad69"/>
+          <ellipse id="putting-green" cx="320" cy="200" rx="72" ry="53" fill="#b6cb87"/>
+          <circle id="target-ring" class="distance-ring" cx="320" cy="200" r="28"/>
+          <rect x="289" y="549" width="62" height="38" rx="10" fill="#8da569"/><rect x="297" y="556" width="46" height="24" rx="4" fill="#b0c381"/>
+          <circle cx="295" cy="575" r="4" fill="#e9cb82"/><circle cx="345" cy="575" r="4" fill="#e9cb82"/>
+          <line id="aim-line" class="aim-line" x1="320" y1="565" x2="320" y2="150"/>
+          <g id="flag"><ellipse cx="0" cy="0" rx="5" ry="3" fill="#24372a"/><path d="M0 0V-46" stroke="#fff9e7" stroke-width="3"/><path d="M1-46L30-36L1-26Z" fill="#f0d185"/></g>
+          <circle id="landing-mark" cx="320" cy="565" r="10" fill="none" stroke="white" stroke-width="2" visibility="hidden"/>
+          <ellipse id="ball-shadow" cx="320" cy="565" rx="5" ry="2.5" fill="#152a2670"/>
+          <circle id="ball" cx="320" cy="565" r="5" fill="white"/>
+          <text x="320" y="613" fill="#f7f5df" text-anchor="middle" font-family="Arial" font-size="10" letter-spacing="3">TEE BOX</text>
+        </svg>
+      </div>
+      <div class="course-legend"><span>● White ball &nbsp; ⚑ Gold flag</span><span>Blue = water · Cream = sand</span><span>Original fictional holes</span></div>
+    </section>
+    <section class="controls" aria-label="Shot controls">
+      <div class="score-strip"><div><span>Total points</span><strong id="score">0</strong></div><div><span>Personal best</span><strong id="best">0</strong></div></div>
+      <div class="wind"><span class="eyebrow">Wind report</span><strong id="wind-report"></strong><p>Arrows show where wind pushes the ball. ↑ means a tailwind toward the green.</p></div>
+      <fieldset id="shot-controls" style="border:0;padding:0;margin:0"><legend class="eyebrow">Plan your shot</legend>
+      <label for="club">Club</label><select id="club"><option value="115">Pitching wedge · 115 yd</option><option value="130">9-iron · 130 yd</option><option value="145" selected>8-iron · 145 yd</option><option value="160">7-iron · 160 yd</option><option value="175">6-iron · 175 yd</option><option value="190">5-iron · 190 yd</option></select>
+      <label for="power">Swing power <output id="power-label" for="power">90%</output></label><input id="power" type="range" min="40" max="100" value="90"><div class="range-label"><span>40%</span><span>100%</span></div>
+      <label for="aim">Aim <output id="aim-label" for="aim">Straight</output></label><input id="aim" type="range" min="-25" max="25" value="0"><div class="range-label"><span>← 25° left</span><span>25° right →</span></div>
+      </fieldset>
+      <p id="estimate" class="estimate"></p>
+      <button id="swing" class="action" type="button">Swing the club ↗</button><button id="next" class="action" type="button" hidden>Next hole →</button>
+      <button id="restart" class="secondary" type="button">Restart round</button>
+      <div id="result" class="result" role="status" aria-live="polite">Choose a club and adjust your power. Try to land as close to the flag as possible.</div>
+    </section>
+  </div>
+  <div class="bottom"><section><h2>Your scorecard</h2><table><caption style="text-align:left;font-size:12px;color:#56675c;padding-bottom:7px">One scored shot on each par-3 hole</caption><thead><tr><th scope="col">Hole</th><th scope="col">Finish</th><th scope="col">Points</th></tr></thead><tbody id="scorecard"></tbody></table></section><section><h2>Read it. Choose it. Swing it.</h2><p>Club yardages are full-power carries in calm conditions. Power scales the distance. Aim left or right to compensate for crosswinds; add power or club up into a headwind.</p><p>Every 1 mph of wind pushes the landing 0.8 yards in its arrow direction. Points = 1,000 − 20 × distance from the pin in yards (minimum zero). Sand costs 150 points; water costs 400. The result is based on landing distance, with no roll or random swing error.</p><p>Choose “Next hole” after each shot. Three shots complete a round, with a maximum of 3,000 points. Restart replays the same holes and winds so you can improve. Personal best saves on this browser when storage is available.</p></section></div>
+</main>
+<script>
+'use strict';
+// Coordinates are in yards: x is right of the tee; y is toward the flag.
+const holes = [
+ {name:'Coastal Carry',note:'A seaside green with trouble on the right.',yards:135,wind:{x:7,y:3},hazards:[{type:'water',x:36,y:132,rx:23,ry:43},{type:'sand',x:-25,y:126,rx:10,ry:13}]},
+ {name:'Sandhill Approach',note:'A longer carry between two guarding bunkers.',yards:165,wind:{x:-5,y:-9},hazards:[{type:'sand',x:-25,y:161,rx:12,ry:16},{type:'sand',x:27,y:174,rx:11,ry:14},{type:'water',x:-65,y:83,rx:20,ry:28}]},
+ {name:'Island Nerves',note:'Carry the water. Trust your distance.',yards:150,wind:{x:10,y:-5},hazards:[{type:'water',x:0,y:108,rx:65,ry:18},{type:'sand',x:26,y:153,rx:10,ry:13}]}
+];
+const $ = id => document.getElementById(id);
+const scale = 2.3, tee = {x:320,y:565};
+let holeIndex=0, results=[], phase='ready', animationId=0, generation=0, best=0;
+try {best=Math.max(0,Math.min(3000,Number(localStorage.getItem('golf-pin-best'))||0));} catch (_) { /* Game works when browser storage is unavailable. */ }
+$('best').textContent=best;
+function point(x,y){return {x:tee.x+x*scale,y:tee.y-y*scale};}
+function windText(w){const arrow=(w.x>0?(w.y>0?'↗':w.y<0?'↘':'→'):w.x<0?(w.y>0?'↖':w.y<0?'↙':'←'):w.y>0?'↑':'↓');return `${arrow} ${Math.hypot(w.x,w.y).toFixed(1)} mph · ${Math.abs(w.x)} right/left, ${Math.abs(w.y)} forward/back`;}
+function calculateShot(hole,carry,power,aim){
+ const angle=aim*Math.PI/180;
+ const x=carry*power/100*Math.sin(angle)+hole.wind.x*.8;
+ const y=carry*power/100*Math.cos(angle)+hole.wind.y*.8;
+ const distance=Math.hypot(x,y-hole.yards);
+ // The same ellipses drive both drawing and collision checks.
+ const hazard=hole.hazards.find(h=>((x-h.x)/h.rx)**2+((y-h.y)/h.ry)**2<=1)?.type||null;
+ const penalty=hazard==='water'?400:hazard==='sand'?150:0;
+ return {x,y,distance,hazard,points:Math.max(0,Math.round(1000-distance*20-penalty))};
+}
+function updateControls(){const power=Number($('power').value),aim=Number($('aim').value);$('power-label').textContent=`${power}%`;$('aim-label').textContent=aim===0?'Straight':`${Math.abs(aim)}° ${aim<0?'left':'right'}`;$('estimate').textContent=`Calm-air carry: ${(Number($('club').value)*power/100).toFixed(1)} yd · wind applies in flight`;
+ const end=point(Math.sin(aim*Math.PI/180)*180,Math.cos(aim*Math.PI/180)*180);$('aim-line').setAttribute('x2',end.x);$('aim-line').setAttribute('y2',end.y);}
+function setBall(x,y,air=0){const p=point(x,y);$('ball').setAttribute('cx',p.x);$('ball').setAttribute('cy',p.y-air);$('ball').setAttribute('r',5+air/40);$('ball-shadow').setAttribute('cx',p.x);$('ball-shadow').setAttribute('cy',p.y);}
+function renderScorecard(){ $('scorecard').replaceChildren();holes.forEach((h,i)=>{const row=document.createElement('tr');const r=results[i];[`${i+1}. ${h.name}`,r?`${(r.distance*3).toFixed(1)} ft${r.hazard?' · '+r.hazard:''}`:'—',r?String(r.points):'—'].forEach(text=>{const cell=document.createElement('td');cell.textContent=text;row.append(cell);});$('scorecard').append(row);});$('score').textContent=results.reduce((sum,r)=>sum+r.points,0);}
+function loadHole(){const h=holes[holeIndex];phase='ready';$('hole-label').textContent=`HOLE ${holeIndex+1} / 3 · PAR 3`;$('hole-name').textContent=h.name;$('hole-note').textContent=h.note;$('yards').textContent=h.yards;
+ const pin=point(0,h.yards);$('flag').setAttribute('transform',`translate(${pin.x} ${pin.y})`);['green-fringe','putting-green','target-ring'].forEach(id=>$(id).setAttribute('cy',pin.y));
+ $('hazards').replaceChildren();h.hazards.forEach(hazard=>{const e=document.createElementNS('http://www.w3.org/2000/svg','ellipse');const p=point(hazard.x,hazard.y);Object.entries({cx:p.x,cy:p.y,rx:hazard.rx*scale,ry:hazard.ry*scale,fill:hazard.type==='water'?'url(#water-lines)':'#ecdcab',stroke:hazard.type==='water'?'#91b4a1':'#657e4b','stroke-width':5}).forEach(([k,v])=>e.setAttribute(k,v));$('hazards').append(e);});
+ const w=h.wind;$('wind-report').textContent=windText(w).split(' · ')[0];$('wind-report').nextElementSibling.textContent=`Push: ${Math.abs(w.x)} mph ${w.x<0?'left':'right'}, ${Math.abs(w.y)} mph ${w.y<0?'headwind':'tailwind'}. Arrows show where the ball moves.`;
+ $('shot-controls').disabled=false;$('swing').hidden=false;$('swing').disabled=false;$('next').hidden=true;$('aim-line').style.opacity='.6';$('landing-mark').setAttribute('visibility','hidden');setBall(0,0);$('result').textContent='Choose your club, read the wind, and take your shot.';updateControls();}
+function finishShot(r){results.push(r);phase='landed';renderScorecard();const mark=point(r.x,r.y);$('landing-mark').setAttribute('cx',mark.x);$('landing-mark').setAttribute('cy',mark.y);$('landing-mark').setAttribute('visibility','visible');
+ const heading=document.createElement('strong');heading.textContent=`${r.points.toLocaleString()} points`;
+ const detail=document.createElement('span');detail.textContent=`${(r.distance*3).toFixed(1)} feet from the pin${r.hazard==='water'?' · Water! 400-point penalty.':r.hazard==='sand'?' · Bunker! 150-point penalty.':r.distance<3?' · Brilliant shot!':r.distance<10?' · On target.':' · Adjust your club or aim next round.'}`;
+ $('result').replaceChildren(heading,detail);$('swing').hidden=true;$('next').hidden=false;
+ if(holeIndex===2){phase='complete';const total=results.reduce((sum,r)=>sum+r.points,0);const summary=document.createElement('p');summary.textContent=`Round complete: ${total.toLocaleString()} / 3,000 points.`;$('result').append(summary);$('next').textContent='Play another round ↻';if(total>best){best=total;$('best').textContent=best;try{localStorage.setItem('golf-pin-best',String(best));}catch(_){} }}else{$('next').textContent='Next hole →';}
+ $('next').focus({preventScroll:true});}
+function swing(){if(phase!=='ready')return;phase='flying';$('shot-controls').disabled=true;$('swing').disabled=true;$('aim-line').style.opacity='0';$('result').textContent='Ball in flight…';const shot=calculateShot(holes[holeIndex],Number($('club').value),Number($('power').value),Number($('aim').value));const token=generation;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;const duration=reduced?100:1500;let start=null;
+ function frame(now){if(token!==generation)return;if(start===null)start=now;const t=Math.min(1,(now-start)/duration);const ease=1-(1-t)**1.5;setBall(shot.x*ease,shot.y*ease,reduced?0:Math.sin(t*Math.PI)*95);if(t<1)animationId=requestAnimationFrame(frame);else{setBall(shot.x,shot.y);finishShot(shot);}}animationId=requestAnimationFrame(frame);}
+function restart(){generation++;cancelAnimationFrame(animationId);holeIndex=0;results=[];$('club').value='145';$('power').value='90';$('aim').value='0';renderScorecard();loadHole();}
+['club','power','aim'].forEach(id=>$(id).addEventListener('input',updateControls));$('swing').addEventListener('click',swing);$('restart').addEventListener('click',restart);$('next').addEventListener('click',()=>{if(phase==='complete')restart();else if(phase==='landed'){holeIndex++;loadHole();}$('swing').focus({preventScroll:true});});
+restart();
+</script>
+</body>
+</html>
